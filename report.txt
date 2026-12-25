@@ -1,4 +1,4 @@
-goquality report for iv-one/goquality@60fef2fb01d330727cfdb7497a6c59dbccc55cd7 (2026-11-21)
+goquality report for iv-one/goquality@4ea7225ea3954318481f140e0e11acd199fde8aa (2026-12-25)
 
 Go Quality  github.com/iv-one/goquality
 
@@ -55,5 +55,5 @@ Security
 Overall
   issues ............................... 0
   suppressed ........................... 8
-  time ............................. 37.2s
+  time ............................. 30.0s
   goquality version .............. (devel)
