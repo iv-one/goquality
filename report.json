@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "goquality_version": "(devel)",
-  "commit": "e42d14949c9526a07e133c1b4f04a867ec370c31",
-  "timestamp": "2026-12-26T01:38:10Z",
+  "commit": "848687ed13225795cba7745efdfcab661cafce42",
+  "timestamp": "2026-12-26T04:45:21Z",
   "settings": {
     "patterns": [
       "./..."
@@ -61,7 +61,7 @@
         "summary": "PASS",
         "weight": 0.1,
         "score": 1,
-        "duration_seconds": 0.000003585
+        "duration_seconds": 0.000478756
       },
       {
         "name": "govet",
@@ -71,7 +71,7 @@
         "summary": "PASS",
         "weight": 0.2,
         "score": 1,
-        "duration_seconds": 7.367933193
+        "duration_seconds": 6.315782409
       },
       {
         "name": "staticcheck",
@@ -81,7 +81,7 @@
         "summary": "PASS",
         "weight": 0.15,
         "score": 1,
-        "duration_seconds": 7.352327625
+        "duration_seconds": 6.315795798
       },
       {
         "name": "errcheck",
@@ -91,7 +91,7 @@
         "summary": "PASS",
         "weight": 0.1,
         "score": 1,
-        "duration_seconds": 7.35233723
+        "duration_seconds": 6.315777884
       },
       {
         "name": "ineffassign",
@@ -101,7 +101,7 @@
         "summary": "PASS",
         "weight": 0.05,
         "score": 1,
-        "duration_seconds": 7.352338934
+        "duration_seconds": 6.291654561
       },
       {
         "name": "gofmt",
@@ -111,7 +111,7 @@
         "summary": "100%",
         "weight": 0.15,
         "score": 1,
-        "duration_seconds": 0.035911005
+        "duration_seconds": 0.024138032
       },
       {
         "name": "complexity",
@@ -143,7 +143,7 @@
             "value": 0
           }
         ],
-        "duration_seconds": 0.000921233
+        "duration_seconds": 0.000854611
       },
       {
         "name": "misspell",
@@ -153,7 +153,7 @@
         "summary": "PASS",
         "weight": 0.02,
         "score": 1,
-        "duration_seconds": 0.141583595
+        "duration_seconds": 0.012534349
       },
       {
         "name": "nolint",
@@ -162,7 +162,7 @@
         "status": "info",
         "summary": "PASS",
         "weight": 0,
-        "duration_seconds": 0.000854163
+        "duration_seconds": 0.000530397
       },
       {
         "name": "license",
@@ -172,7 +172,7 @@
         "summary": "LICENSE",
         "weight": 0.03,
         "score": 1,
-        "duration_seconds": 0.000034923
+        "duration_seconds": 0.111499931
       },
       {
         "name": "tests",
@@ -194,7 +194,7 @@
             "value": 11
           }
         ],
-        "duration_seconds": 0.00606092
+        "duration_seconds": 0.007959245
       },
       {
         "name": "coverage",
@@ -216,7 +216,7 @@
             "value": 0
           }
         ],
-        "duration_seconds": 30.620636329
+        "duration_seconds": 24.954310511
       },
       {
         "name": "govulncheck",
@@ -243,7 +243,7 @@
             "value": 0
           }
         ],
-        "duration_seconds": 11.752107081
+        "duration_seconds": 9.96250127
       },
       {
         "name": "gosec",
@@ -271,7 +271,7 @@
           }
         ],
         "suppressed": 8,
-        "duration_seconds": 0.546657058
+        "duration_seconds": 0.442123976
       }
     ],
     "next_steps": [
@@ -284,6 +284,6 @@
         "hint": "Add tests for uncovered code; go test -coverpkg=./... -coverprofile=c.out ./... \u0026\u0026 go tool cover -func=c.out shows the gaps."
       }
     ],
-    "duration_seconds": 30.62101686
+    "duration_seconds": 24.971980725999998
   }
 }
