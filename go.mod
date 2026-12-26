@@ -10,7 +10,7 @@ require (
 	github.com/securego/gosec/v2 v2.30.0
 	golang.org/x/mod v0.44.0
 	golang.org/x/tools v0.54.0
-	golang.org/x/vuln v1.10.0
+	golang.org/x/vuln v1.11.0
 	honnef.co/go/tools v0.8.2
 )
 
